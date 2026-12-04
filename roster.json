@@ -1,0 +1,341 @@
+{
+ "characters": [
+  {
+   "description": "The protagonist. A founder-kingpin in his mid-30s who runs a corporate empire by day and the streets by night.",
+   "id": "01",
+   "output": "workspace/game-dev/character-engine/output/media-generation-01-corporate-boss-0-b5b05ac8-14e2-40d6-bd3b-d6aaa49a3407.webp",
+   "status": "done",
+   "title": "The Corporate Boss",
+   "visual_notes": "Tailored dark suit with streetwear edge, gold accent details, calm commanding stance, one hand adjusting a cufflink."
+  },
+  {
+   "description": "Street-level operator who solves problems money alone cannot. Loyal, quiet, always three steps ahead.",
+   "id": "02",
+   "output": "workspace/game-dev/character-engine/output/media-generation-02-the-fixer-0-ea4c13f2-4800-4c2f-b03b-da18e9019f40.webp",
+   "status": "done",
+   "title": "The Fixer",
+   "visual_notes": "Tactical streetwear, head wrap, earpiece, heavy duffel bag slung over one shoulder."
+  },
+  {
+   "description": "A cybersecurity phantom who protects the community's digital territory. Nobody has seen their face.",
+   "id": "03",
+   "output": "workspace/game-dev/character-engine/output/media-generation-03-the-ghost-0-7e56d300-cb86-4b52-a530-501130feb68d.webp",
+   "status": "done",
+   "title": "The Ghost",
+   "visual_notes": "Hooded techwear figure, face half-shadowed under the hood, faint holographic interface lines etched in the linework around one hand."
+  },
+  {
+   "description": "Community power broker and elder. Every deal in the neighborhood passes through her blessing.",
+   "id": "04",
+   "output": "workspace/game-dev/character-engine/output/media-generation-04-the-matriarch-0-93486e30-9ad5-4e06-9655-be4758d4b526.webp",
+   "status": "done",
+   "title": "The Matriarch",
+   "visual_notes": "Regal elder woman, street-luxury fusion attire with Ankara print accents, ornate walking staff, composed powerful posture."
+  },
+  {
+   "description": "The player protagonist. A temporal operative who moves through history correcting global injustice.",
+   "id": "05",
+   "output": "workspace/game-dev/character-engine/output/media-generation-05-agent-of-time-0-bdad6730-d91a-4608-860f-53faa5de3724.webp",
+   "status": "done",
+   "title": "The Agent of Time",
+   "visual_notes": "Ageless, composed, mid-30s appearance. Sleek dark greatcoat threaded with faintly glowing temporal seam lines, wrist-mounted chrono-dial device, eyes with a subtle temporal shimmer."
+  },
+  {
+   "description": "Leader of the Pure Humans — the displaced people whose lore remembers when they were in charge, now quietly seeking to restore that reality.",
+   "id": "06",
+   "output": "workspace/game-dev/character-engine/output/media-generation-06-p47-theist-leader-0-690efee1-b449-45a9-94fd-f2e734f4ea55.webp",
+   "status": "done",
+   "title": "The P47 Theist Leader",
+   "visual_notes": "Dignified prime-age leader with ascetic bearing. Ceremonial white and gold robes fused with ancient sacred geometry, an icon-staff of the old faith, serene defiant expression."
+  },
+  {
+   "description": "A ruler of the ~57,xxx utopia — the Terrestrial Hybrids in control of all societies on earth, beneath whose serene order 99% of life thrives.",
+   "id": "07",
+   "output": "workspace/game-dev/character-engine/output/media-generation-07-p52-terrestrial-hybrid-0-1691716e-5377-4300-a032-6c0e9b0ee25f.webp",
+   "status": "done",
+   "title": "The P52 Terrestrial Hybrid",
+   "visual_notes": "Flawless elegant being with subtly non-human grace: faint bioluminescent tracings along the skin, elongated refined proportions. Pristine pearl-white administrative attire woven with living-tech filaments, calm unsettling perfection in the gaze."
+  },
+  {
+   "description": "One of the Sea People — the ancient Atlanteans, progenitors of the hybrid bloodlines.",
+   "id": "08",
+   "output": "workspace/game-dev/character-engine/output/media-generation-08-atlantean-progenitor-0-5a0e456c-fc31-4161-bbd3-35f57dd9d9ee.webp",
+   "status": "done",
+   "title": "The Atlantean Progenitor",
+   "visual_notes": "Majestic aquatic figure in deep-sea tones, bioluminescent markings across the skin, armor elements of coral and mother-of-pearl, a tidal trident-staff, seawater beading on the skin."
+  },
+  {
+   "description": "The next generation: an advanced hybrid mix beyond the P52 line.",
+   "id": "09",
+   "output": "workspace/game-dev/character-engine/output/media-generation-09-p60-advanced-mix-0-bcf52931-258e-479a-89de-7a8657b27704.webp",
+   "status": "done",
+   "title": "P-60 Advanced Mix",
+   "visual_notes": "Seamlessly blended next-generation traits, iridescent adaptive attire, poised between eras."
+  },
+  {
+   "description": "Of American Indian heritage carrying Atlantean sea lineage — the living bridge between the Sea People and the continent's first peoples.",
+   "id": "10",
+   "output": "workspace/game-dev/character-engine/output/10-the-sea-hybrid.webp",
+   "status": "done",
+   "title": "The Sea-Hybrid",
+   "visual_notes": "Regalia honoring both lineages: Indigenous craftsmanship fused with oceanic motifs — mother-of-pearl, turquoise, deep-sea tones; dignified warrior-scholar bearing."
+  },
+  {
+   "description": "The mascot spirit of the trust-fund empire, grown into the saga — a confident child prodigy boss. From the user's own Trust Fund Baby chibi brand art.",
+   "id": "11",
+   "output": "workspace/game-dev/character-engine/output/media-generation-11-young-mogul-0-559d2131-aadc-418b-b878-a2541086c108.webp",
+   "status": "done",
+   "title": "The Young Mogul",
+   "visual_notes": "About ten years old, rich brown skin. Impeccably tailored black junior suit, white shirt, gold-yellow tie. Stands amid treasure — money bags, gold coins, diamonds. Confident thumbs-up, calm self-assured expression."
+  },
+  {
+   "description": "A poised young prodigy — elegance and mischief in equal measure. From the user's 'Baby Bel Air' brand art.",
+   "id": "12",
+   "output": "workspace/game-dev/character-engine/output/media-generation-12-the-heiress-0-2e670c21-4177-42b8-895c-fb5d2314a80c.webp",
+   "status": "done",
+   "title": "The Heiress",
+   "visual_notes": "About nine years old, deep brown skin, long braided black hair. Tailored mauve junior suit, gold earrings, designer sneakers. Gazing down at gleaming gold coins, one eyebrow raised in clever amusement."
+  },
+  {
+   "description": "Guardian of the sun's gate — a formidable warrior woman. Reimagined from the user's commissioned 2022 concept sheets.",
+   "id": "13",
+   "output": "workspace/game-dev/character-engine/output/13-solar-warden.webp",
+   "status": "done",
+   "title": "The Solar Warden",
+   "visual_notes": "Dark-skinned warrior woman. Burnished orange-and-gold segmented armor over a flowing white skirt with rainbow-woven hem, crescent-moon headdress with hanging beads, tall staff crowned with twin rings. Regal battle-ready stance."
+  },
+  {
+   "description": "The vanguard of his people — a powerful warrior chieftain. Reimagined from the user's commissioned 2022 concept sheets.",
+   "id": "14",
+   "output": "workspace/game-dev/character-engine/output/14-feathered-vanguard.webp",
+   "status": "done",
+   "title": "The Feathered Vanguard",
+   "visual_notes": "Dark-skinned warrior, crimson war regalia with white accents, magnificent sweeping white feather headdress with red and blue tips, beaded chest piece with paw emblem, long braided hair. Towering confident stance."
+  },
+  {
+   "id": "23",
+   "title": "Fedora Boss (Kid)",
+   "status": "done",
+   "description": "Light-skinned boss baby in black fedora and tailored black suit, gold bitcoin coins pinned on the jacket, diamond stud earring. Confident smirk, one thumb up. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Chibi proportions, about eight years old. Signature: black fedora, bitcoin coins, diamond earring.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-23-fedora-boss-party-0-0f2b194f-56bf-4cb3-bc24-78f8f2b8f666.webp"
+  },
+  {
+   "id": "24",
+   "title": "Top Bun (Kid)",
+   "status": "done",
+   "description": "Dark-brown-skinned girl with vivid green eyes, hair in a neat top bun, black outfit with colorful gem buttons. Calm confident gaze, one hand raised showing rings. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Chibi proportions, about eight years old. Signature: top bun, green eyes, gem buttons.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-24-top-bun-party-0-93e3b291-a580-4fe2-b80c-78d139ba2c61.webp"
+  },
+  {
+   "id": "25",
+   "title": "Shades (Kid)",
+   "status": "done",
+   "description": "Light-skinned boy with black hair and black sunglasses, tailored black suit, holding a gray money bag with a $ emblem. Cool assured stance. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Chibi proportions, about eight years old. Signature: black sunglasses, money bag.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-25-shades-party-0-f1c6f82c-2e5e-43b8-aa75-7ed3ef32f15a.webp"
+  },
+  {
+   "id": "26",
+   "title": "Afro (Kid)",
+   "status": "done",
+   "description": "Dark-brown-skinned boy with a rounded black afro, tailored black suit, arms crossed. Steady self-assured expression. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Chibi proportions, about eight years old. Signature: afro, crossed arms.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-26-afro-party-0-e4f1ec2d-95a0-4920-8e57-55d1c218e3fb.webp"
+  },
+  {
+   "id": "27",
+   "title": "Bulldog (Kid)",
+   "status": "done",
+   "description": "Brown bulldog pup in a gray camo bucket hat and gray polo shirt, holding a fan of green cash. Cheerful loyal grin. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Chibi proportions, young pup. Signature: camo bucket hat, cash fan.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-27-bulldog-party-0-d2165bba-f160-4833-80b0-4652f7e4eb62.webp"
+  },
+  {
+   "id": "28",
+   "title": "Gold Fox (Kid)",
+   "status": "done",
+   "description": "Orange fox kit with round glasses, gray pinstripe suit, holding a gleaming gold bar. Clever bright-eyed smile. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Chibi proportions, young kit. Signature: round glasses, gold bar.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-28-gold-fox-party-0-00937196-dbc7-433b-9ba7-7addf2c53c6f.webp"
+  },
+  {
+   "id": "29",
+   "title": "A.T.U.M Alien (Kid)",
+   "status": "done",
+   "description": "Light-blue alien child with large dark eyes, white A.T.U.M visor cap, black outfit, holding a gray money bag with a $ emblem. Gentle curious expression. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Chibi proportions, alien child. Signature: A.T.U.M visor, money bag.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-29-atum-alien-party-0-f8bcf26a-bb54-4793-9ba4-d534c42c87fe.webp"
+  },
+  {
+   "id": "30",
+   "title": "Fedora Boss (Teen)",
+   "status": "done",
+   "description": "Teen version of the Trust Fund Baby crew member: about sixteen boy. Light skin, black fedora, tailored black suit, gold bitcoin coins on the jacket, diamond stud earring. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Teen proportions, about sixteen. Signature traits preserved: Light skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-30-fedora-boss-teen-party-0-e79d5f63-5446-43aa-905d-827c2e1dffc4.webp"
+  },
+  {
+   "id": "31",
+   "title": "Top Bun (Teen)",
+   "status": "done",
+   "description": "Teen version of the Trust Fund Baby crew member: about sixteen girl. Dark brown skin, vivid green eyes, hair in a top bun, black outfit with colorful gem buttons. She carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Teen proportions, about sixteen. Signature traits preserved: Dark brown skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-31-top-bun-teen-party-0-d539a7fc-812c-402e-ac86-a894c0832be0.webp"
+  },
+  {
+   "id": "32",
+   "title": "Shades (Teen)",
+   "status": "done",
+   "description": "Teen version of the Trust Fund Baby crew member: about sixteen boy. Light skin, black hair, black sunglasses, tailored black suit, gray money bag with $ emblem. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Teen proportions, about sixteen. Signature traits preserved: Light skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-32-shades-teen-party-0-053b7a73-8376-442a-a652-d580706dfa45.webp"
+  },
+  {
+   "id": "33",
+   "title": "Afro (Teen)",
+   "status": "done",
+   "description": "Teen version of the Trust Fund Baby crew member: about sixteen boy. Dark brown skin, rounded black afro, tailored black suit, arms crossed. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Teen proportions, about sixteen. Signature traits preserved: Dark brown skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-33-afro-teen-party-0-369405eb-9c51-4449-808b-ef1a26ae7f9e.webp"
+  },
+  {
+   "id": "34",
+   "title": "Bulldog (Teen)",
+   "status": "done",
+   "description": "Teen version of the Trust Fund Baby crew member: about sixteen male bulldog. Brown fur, gray camo bucket hat, gray polo shirt, fan of green cash. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Teen proportions, about sixteen. Signature traits preserved: Brown fur.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-34-bulldog-teen-party-0-9a9c5d81-765f-4962-8eed-6f19a89db4ab.webp"
+  },
+  {
+   "id": "35",
+   "title": "Gold Fox (Teen)",
+   "status": "done",
+   "description": "Teen version of the Trust Fund Baby crew member: about sixteen male fox. Orange fur, round glasses, gray pinstripe suit, gleaming gold bar. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Teen proportions, about sixteen. Signature traits preserved: Orange fur.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-35-gold-fox-teen-party-0-3fa22d57-da39-4dac-a742-a685da810d6d.webp"
+  },
+  {
+   "id": "36",
+   "title": "A.T.U.M Alien (Teen)",
+   "status": "done",
+   "description": "Teen version of the Trust Fund Baby crew member: about sixteen ageless alien. Light-blue skin, large dark eyes, white A.T.U.M visor cap, black outfit, gray money bag with $ emblem. They carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Teen proportions, about sixteen. Signature traits preserved: Light-blue skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-36-atum-alien-teen-party-0-d5a37ed8-4323-42cf-aa02-9e2fe35fcec9.webp"
+  },
+  {
+   "id": "37",
+   "title": "Fedora Boss (Adult)",
+   "status": "done",
+   "description": "Adult version of the Trust Fund Baby crew member: in his prime, about thirty-five boy. Light skin, black fedora, tailored black suit, gold bitcoin coins on the jacket, diamond stud earring. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Adult proportions, in his prime, about thirty-five. Signature traits preserved: Light skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-37-fedora-boss-adult-party-0-33c9c301-01a7-4779-aeee-abdada5b780e.webp"
+  },
+  {
+   "id": "38",
+   "title": "Top Bun (Adult)",
+   "status": "done",
+   "description": "Adult version of the Trust Fund Baby crew member: in his prime, about thirty-five girl. Dark brown skin, vivid green eyes, hair in a top bun, black outfit with colorful gem buttons. She carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Adult proportions, in his prime, about thirty-five. Signature traits preserved: Dark brown skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-38-top-bun-adult-party-0-2ddf49a4-1a5f-407b-bf09-0eeb54aecaaa.webp"
+  },
+  {
+   "id": "39",
+   "title": "Shades (Adult)",
+   "status": "done",
+   "description": "Adult version of the Trust Fund Baby crew member: in his prime, about thirty-five boy. Light skin, black hair, black sunglasses, tailored black suit, gray money bag with $ emblem. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Adult proportions, in his prime, about thirty-five. Signature traits preserved: Light skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-39-shades-adult-party-0-c842e0c7-205c-4d79-9e13-2377478c48ef.webp"
+  },
+  {
+   "id": "40",
+   "title": "Afro (Adult)",
+   "status": "done",
+   "description": "Adult version of the Trust Fund Baby crew member: in his prime, about thirty-five boy. Dark brown skin, rounded black afro, tailored black suit, arms crossed. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Adult proportions, in his prime, about thirty-five. Signature traits preserved: Dark brown skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-40-afro-adult-party-0-154a2c1a-ebed-4772-90fe-a9de0ca077fa.webp"
+  },
+  {
+   "id": "41",
+   "title": "Bulldog (Adult)",
+   "status": "done",
+   "description": "Adult version of the Trust Fund Baby crew member: in his prime, about thirty-five male bulldog. Brown fur, gray camo bucket hat, gray polo shirt, fan of green cash. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Adult proportions, in his prime, about thirty-five. Signature traits preserved: Brown fur.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-41-bulldog-adult-party-0-c0722a41-20e9-4900-8669-94f1d8adfab6.webp"
+  },
+  {
+   "id": "42",
+   "title": "Gold Fox (Adult)",
+   "status": "done",
+   "description": "Adult version of the Trust Fund Baby crew member: in his prime, about thirty-five male fox. Orange fur, round glasses, gray pinstripe suit, gleaming gold bar. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Adult proportions, in his prime, about thirty-five. Signature traits preserved: Orange fur.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-42-gold-fox-adult-party-0-ed125098-1ad8-49d1-bb62-36b6523624d6.webp"
+  },
+  {
+   "id": "43",
+   "title": "A.T.U.M Alien (Adult)",
+   "status": "done",
+   "description": "Adult version of the Trust Fund Baby crew member: in his prime, about thirty-five ageless alien. Light-blue skin, large dark eyes, white A.T.U.M visor cap, black outfit, gray money bag with $ emblem. They carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Adult proportions, in his prime, about thirty-five. Signature traits preserved: Light-blue skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-43-atum-alien-adult-party-0-edf2864d-e4a7-4f11-80e1-847426c4d51e.webp"
+  },
+  {
+   "id": "44",
+   "title": "Fedora Boss (Elder)",
+   "status": "done",
+   "description": "Elder version of the Trust Fund Baby crew member: a distinguished elder, about seventy boy. Light skin, black fedora, tailored black suit, gold bitcoin coins on the jacket, diamond stud earring. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Elder proportions, a distinguished elder, about seventy. Signature traits preserved: Light skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-44-fedora-boss-elder-party-0-eb4731e3-1784-4535-8d5b-a57333f2519e.webp"
+  },
+  {
+   "id": "45",
+   "title": "Top Bun (Elder)",
+   "status": "done",
+   "description": "Elder version of the Trust Fund Baby crew member: a distinguished elder, about seventy girl. Dark brown skin, vivid green eyes, hair in a top bun, black outfit with colorful gem buttons. She carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Elder proportions, a distinguished elder, about seventy. Signature traits preserved: Dark brown skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-45-top-bun-elder-party-0-037432be-cdc4-4f90-a8e7-f3623748c48f.webp"
+  },
+  {
+   "id": "46",
+   "title": "Shades (Elder)",
+   "status": "done",
+   "description": "Elder version of the Trust Fund Baby crew member: a distinguished elder, about seventy boy. Light skin, black hair, black sunglasses, tailored black suit, gray money bag with $ emblem. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Elder proportions, a distinguished elder, about seventy. Signature traits preserved: Light skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-46-shades-elder-party-0-359ec134-e000-45a0-a6b1-de053eae90bf.webp"
+  },
+  {
+   "id": "47",
+   "title": "Afro (Elder)",
+   "status": "done",
+   "description": "Elder version of the Trust Fund Baby crew member: a distinguished elder, about seventy boy. Dark brown skin, rounded black afro, tailored black suit, arms crossed. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Elder proportions, a distinguished elder, about seventy. Signature traits preserved: Dark brown skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-47-afro-elder-party-0-762630d9-1698-472c-87c5-305b8b6b1b40.webp"
+  },
+  {
+   "id": "48",
+   "title": "Bulldog (Elder)",
+   "status": "done",
+   "description": "Elder version of the Trust Fund Baby crew member: a distinguished elder, about seventy male bulldog. Brown fur, gray camo bucket hat, gray polo shirt, fan of green cash. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Elder proportions, a distinguished elder, about seventy. Signature traits preserved: Brown fur.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-48-bulldog-elder-party-0-2cd1303f-03d4-4345-97fd-0a1afb1864dd.webp"
+  },
+  {
+   "id": "49",
+   "title": "Gold Fox (Elder)",
+   "status": "done",
+   "description": "Elder version of the Trust Fund Baby crew member: a distinguished elder, about seventy male fox. Orange fur, round glasses, gray pinstripe suit, gleaming gold bar. He carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Elder proportions, a distinguished elder, about seventy. Signature traits preserved: Orange fur.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-49-gold-fox-elder-party-0-10a1c60d-dcce-4b8e-aacc-1aa5c6082a3b.webp"
+  },
+  {
+   "id": "50",
+   "title": "A.T.U.M Alien (Elder)",
+   "status": "done",
+   "description": "Elder version of the Trust Fund Baby crew member: a distinguished elder, about seventy ageless alien. Light-blue skin, large dark eyes, white A.T.U.M visor cap, black outfit, gray money bag with $ emblem. They carries the same confident crew energy at this age. From the user's Trust Fund Baby crew lineup.",
+   "visual_notes": "Elder proportions, a distinguished elder, about seventy. Signature traits preserved: Light-blue skin.",
+   "output": "workspace/game-dev/character-engine/output/media-generation-50-atum-alien-elder-party-0-463a00cc-79fd-4a2a-bbe0-46bec1d380d6.webp"
+  }
+ ],
+ "world": "Untitled open-world game concept — agent of time saga"
+}
